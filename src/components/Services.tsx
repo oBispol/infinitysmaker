@@ -28,7 +28,7 @@ export function Services({ services }: { services: ServiceItem[] }) {
         </div>
 
         <p className="mt-5 text-[11px] text-muted">
-          ✳ Imagens ilustrativas. Substitua pelas fotos reais dos serviços quando receber os arquivos da cliente.
+          ✳ Imagens ilustrativas dos serviços.
         </p>
       </div>
     </section>

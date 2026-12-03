@@ -20,6 +20,11 @@ export interface HourItem {
   value: string;
 }
 
+export interface GalleryItem {
+  image: string;
+  alt: string;
+}
+
 export interface SiteContent {
   shortName: string;
   businessName: string;
@@ -48,6 +53,21 @@ export interface SiteContent {
     experience: string;
   };
   services: ServiceItem[];
+  gallery: {
+    eyebrow: string;
+    title: string;
+    titleAccent: string;
+    description: string;
+    items: GalleryItem[];
+  };
+  video: {
+    eyebrow: string;
+    title: string;
+    titleAccent: string;
+    description: string;
+    src: string;
+    poster: string;
+  };
   visit: {
     address: string;
     reference: string;
@@ -58,9 +78,6 @@ export interface SiteContent {
   whatsappNumber: string;
   instagramUrl: string;
 }
-
-const illustration = (id: string) =>
-  `https://images.unsplash.com/${id}?auto=format&fit=crop&w=900&q=80`;
 
 export const site: SiteContent = {
   shortName: "au.",
@@ -76,8 +93,8 @@ export const site: SiteContent = {
     headlineAccent: "que muda tudo.",
     description:
       "Um espaço para desacelerar, cuidar de você e sair com as mãos do jeitinho que gosta.",
-    image: illustration("photo-1604654894610-df63bc536371"),
-    imageAlt: "Mãos com unhas cuidadas durante uma sessão de manicure",
+    image: "/images/photo-1.webp",
+    imageAlt: "Unhas cuidadas durante um atendimento no ateliê",
     note: "Beleza nos pequenos rituais",
   },
 
@@ -88,8 +105,8 @@ export const site: SiteContent = {
     lead: "Manicure profissional, com carinho por cada detalhe.",
     body:
       "Conte aqui, em poucas linhas, como você começou na área, quais cursos fez e o que gosta de fazer em cada atendimento. Este é o espaço para a cliente conhecer quem vai cuidar dela.",
-    image: illustration("photo-1632345031435-8727f6897d53"),
-    imageAlt: "Foto ilustrativa de uma manicure em atendimento",
+    image: "/images/photo-2.webp",
+    imageAlt: "Foto do ateliê de unhas",
     formation: "[Cursos ou certificações]",
     experience: "[Tempo de atuação]",
   },
@@ -132,6 +149,42 @@ export const site: SiteContent = {
       imageAlt: "Ilustração representando nail art",
     },
   ],
+
+  gallery: {
+    eyebrow: "Nossos trabalhos",
+    title: "Detalhes que",
+    titleAccent: "a gente cria.",
+    description:
+      "Uma seleção de trabalhos feitos por aqui. Clique em uma foto para ampliar.",
+    items: [
+      {
+        image: "/images/photo-1.webp",
+        alt: "Trabalho de unhas do ateliê — foto 1",
+      },
+      {
+        image: "/images/photo-2.webp",
+        alt: "Trabalho de unhas do ateliê — foto 2",
+      },
+      {
+        image: "/images/photo-3.webp",
+        alt: "Trabalho de unhas do ateliê — foto 3",
+      },
+      {
+        image: "/images/photo-4.webp",
+        alt: "Trabalho de unhas do ateliê — foto 4",
+      },
+    ],
+  },
+
+  video: {
+    eyebrow: "Bastidores",
+    title: "Um pouco do",
+    titleAccent: "nosso dia.",
+    description:
+      "Do cuidado com cada detalhe ao resultado final: um gostinho do que espera por você.",
+    src: "/media/video.mp4",
+    poster: "/media/video-poster.jpg",
+  },
 
   visit: {
     address: "Rua e número · Bairro\nCidade — UF",

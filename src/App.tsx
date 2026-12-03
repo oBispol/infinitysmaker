@@ -1,10 +1,12 @@
 import { About } from "./components/About";
 import { Footer } from "./components/Footer";
+import { Gallery } from "./components/Gallery";
 import { Header } from "./components/Header";
 import { Hero } from "./components/Hero";
 import { HowItWorks } from "./components/HowItWorks";
 import { OrderNotice } from "./components/OrderNotice";
 import { Services } from "./components/Services";
+import { VideoSection } from "./components/VideoSection";
 import { Visit } from "./components/Visit";
 import { WhatsAppButton } from "./components/WhatsAppButton";
 import { site } from "./content/site";
@@ -29,8 +31,10 @@ export function App() {
         />
         <OrderNotice />
         <Services services={site.services} />
+        <Gallery gallery={site.gallery} />
         <About about={site.about} />
         <HowItWorks note={site.arrivalNote} />
+        <VideoSection video={site.video} />
         <Visit visit={site.visit} />
       </main>
 

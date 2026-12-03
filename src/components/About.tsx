@@ -18,9 +18,6 @@ export function About({ about }: { about: SiteContent["about"] }) {
             className="h-[360px] w-full object-cover sm:h-[440px]"
           />
           <span className="absolute -top-3 -left-3 h-24 w-24 border-t border-l border-gold" />
-          <p className="absolute right-0 bottom-0 left-0 bg-ink-950/90 px-4 py-3 text-[9px] tracking-[0.14em] text-gold uppercase">
-            Espaço para foto profissional ou do ateliê
-          </p>
         </div>
 
         <div>
