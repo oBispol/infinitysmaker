@@ -189,7 +189,10 @@ export const site: SiteContent = {
   visit: {
     address: "Estrada do Iguatemi, 2881\nCidade Tiradentes — São Paulo, SP",
     reference: "Estacionamento Negreiros — box 3",
-    hours: [],
+    hours: [
+      { label: "Segunda a sábado", value: "09:00 às 18:00" },
+      { label: "Domingo", value: "09:00 às 14:00" },
+    ],
     mapQuery: "Estrada do Iguatemi, 2881, Cidade Tiradentes, São Paulo - SP",
   },
 

@@ -71,7 +71,8 @@ export function Visit({ visit }: { visit: SiteContent["visit"] }) {
             Vai ser bom <em className="text-gold-metallic">receber você.</em>
           </h2>
           <p className="mt-5 max-w-sm text-sm leading-relaxed text-muted">
-            Venha quando puder. O atendimento é por ordem de chegada.
+            Venha durante o horário de funcionamento. O atendimento é por ordem de
+            chegada.
           </p>
         </div>
 
