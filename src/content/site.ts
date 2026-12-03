@@ -139,7 +139,7 @@ export const site: SiteContent = {
   arrivalNote:
     "O atendimento é feito por ordem de chegada. É só vir durante o horário de funcionamento — não precisa marcar horário.",
 
-  /* Deixe em branco até receber o número real. O botão ficará desativado. */
-  whatsappNumber: "",
+  /* Número real com DDI + DDD (somente dígitos). */
+  whatsappNumber: "5511967960924",
   instagramUrl: "",
 };
