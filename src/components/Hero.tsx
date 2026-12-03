@@ -16,11 +16,11 @@ export function Hero({
       id="inicio"
       className="relative overflow-hidden bg-[radial-gradient(ellipse_at_80%_40%,#2e2611_0%,#171307_35%,#09090b_72%)] px-6 py-14 sm:py-20"
     >
-      <div className="mx-auto mb-10 max-w-7xl">
+      <div className="mx-auto mb-6 max-w-7xl">
         <img
           src={logo.image}
           alt={logo.alt}
-          className="mx-auto h-auto w-full max-w-[460px] rounded-2xl object-contain shadow-2xl ring-1 ring-gold/30 sm:max-w-[540px]"
+          className="mx-auto h-auto w-full max-w-[520px] object-contain sm:max-w-[620px]"
         />
       </div>
 
