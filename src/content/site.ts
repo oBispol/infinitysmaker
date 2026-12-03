@@ -201,5 +201,5 @@ export const site: SiteContent = {
 
   /* Número real com DDI + DDD (somente dígitos). */
   whatsappNumber: "5511949801525",
-  instagramUrl: "",
+  instagramUrl: "https://www.instagram.com/kmpopular_unidadeformosa/",
 };

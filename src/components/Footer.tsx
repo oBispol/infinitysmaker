@@ -7,6 +7,10 @@ export function Footer({
   tagline: string;
   instagramUrl: string;
 }) {
+  const instagramHandle = instagramUrl
+    ? instagramUrl.replace(/\/+$/, "").split("/").pop()
+    : "";
+
   return (
     <footer className="border-t border-white/10 bg-ink-950 px-6 py-12">
       <div className="mx-auto flex max-w-7xl flex-col gap-8 sm:flex-row sm:items-end sm:justify-between">
@@ -26,7 +30,7 @@ export function Footer({
               rel="noopener noreferrer"
               className="text-sm text-gold-200 underline underline-offset-4 hover:text-gold-300"
             >
-              Instagram
+              Instagram · @{instagramHandle}
             </a>
           ) : null}
           <p className="mt-3 text-xs text-muted">
