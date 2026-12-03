@@ -4,9 +4,11 @@ import { WhatsAppLink } from "./WhatsAppLink";
 
 export function Hero({
   hero,
+  logo,
   whatsappNumber,
 }: {
   hero: SiteContent["hero"];
+  logo: SiteContent["logo"];
   whatsappNumber: string;
 }) {
   return (
@@ -14,6 +16,14 @@ export function Hero({
       id="inicio"
       className="relative overflow-hidden bg-[radial-gradient(ellipse_at_80%_40%,#311522_0%,#170f16_35%,#09090b_72%)] px-6 py-14 sm:py-20"
     >
+      <div className="mx-auto mb-10 max-w-7xl">
+        <img
+          src={logo.image}
+          alt={logo.alt}
+          className="mx-auto h-auto w-full max-w-[460px] rounded-2xl object-contain shadow-2xl ring-1 ring-white/10 sm:max-w-[540px]"
+        />
+      </div>
+
       <div className="mx-auto grid max-w-7xl items-center gap-12 lg:grid-cols-[0.95fr_1.05fr]">
         <div>
           <p className="mb-6 flex items-center gap-3 text-[10px] font-bold tracking-[0.2em] text-gold uppercase">

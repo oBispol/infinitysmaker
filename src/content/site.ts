@@ -24,6 +24,10 @@ export interface SiteContent {
   shortName: string;
   businessName: string;
   tagline: string;
+  logo: {
+    image: string;
+    alt: string;
+  };
   hero: {
     headline: string;
     headlineAccent: string;
@@ -62,6 +66,10 @@ export const site: SiteContent = {
   shortName: "au.",
   businessName: "Ateliê de Unhas",
   tagline: "Cuidado em cada detalhe",
+  logo: {
+    image: "/images/logo.jpeg",
+    alt: "Logo do Ateliê de Unhas",
+  },
 
   hero: {
     headline: "Um detalhe",

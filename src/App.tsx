@@ -22,7 +22,11 @@ export function App() {
       <Header shortName={site.shortName} businessName={site.businessName} />
 
       <main id="conteudo">
-        <Hero hero={site.hero} whatsappNumber={site.whatsappNumber} />
+        <Hero
+          hero={site.hero}
+          logo={site.logo}
+          whatsappNumber={site.whatsappNumber}
+        />
         <OrderNotice />
         <Services services={site.services} />
         <About about={site.about} />
