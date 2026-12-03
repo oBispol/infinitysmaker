@@ -71,7 +71,7 @@ export function Visit({ visit }: { visit: SiteContent["visit"] }) {
             Vai ser bom <em className="text-gold-metallic">receber você.</em>
           </h2>
           <p className="mt-5 max-w-sm text-sm leading-relaxed text-muted">
-            Venha durante o horário de funcionamento. O atendimento é por ordem de chegada.
+            Venha quando puder. O atendimento é por ordem de chegada.
           </p>
         </div>
 
@@ -86,20 +86,22 @@ export function Visit({ visit }: { visit: SiteContent["visit"] }) {
                 {visit.address}
               </p>
             </div>
-            <div className="flex gap-3">
-              <Clock aria-hidden="true" className="h-5 w-5 shrink-0 text-gold" />
-              <div>
-                <p className="mb-1 text-[9px] font-bold tracking-[0.16em] text-gold uppercase">
-                  Horários
-                </p>
-                {visit.hours.map((hour) => (
-                  <p key={hour.label} className="text-sm text-cream">
-                    <span className="text-muted">{hour.label}: </span>
-                    {hour.value}
+            {visit.hours.length > 0 ? (
+              <div className="flex gap-3">
+                <Clock aria-hidden="true" className="h-5 w-5 shrink-0 text-gold" />
+                <div>
+                  <p className="mb-1 text-[9px] font-bold tracking-[0.16em] text-gold uppercase">
+                    Horários
                   </p>
-                ))}
+                  {visit.hours.map((hour) => (
+                    <p key={hour.label} className="text-sm text-cream">
+                      <span className="text-muted">{hour.label}: </span>
+                      {hour.value}
+                    </p>
+                  ))}
+                </div>
               </div>
-            </div>
+            ) : null}
             <div className="flex gap-3 sm:col-span-2">
               <Sparkles aria-hidden="true" className="h-5 w-5 shrink-0 text-gold" />
               <p className="text-sm leading-relaxed text-cream">

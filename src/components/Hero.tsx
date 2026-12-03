@@ -28,7 +28,7 @@ export function Hero({
         <div>
           <p className="mb-6 flex items-center gap-3 text-[10px] font-bold tracking-[0.2em] text-gold uppercase">
             <span className="h-px w-7 bg-gold" />
-            Manicure · cuidado · beleza
+            Manicure · sobrancelhas · cílios
           </p>
 
           <h1 className="font-display text-[clamp(2.8rem,6vw,4.7rem)] leading-[1.05] tracking-tight text-cream">

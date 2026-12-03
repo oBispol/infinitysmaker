@@ -37,15 +37,15 @@ export function About({ about }: { about: SiteContent["about"] }) {
           <div className="mt-7 grid max-w-xl gap-3 sm:grid-cols-2">
             <div className="border-l-2 border-gold-500 bg-white/5 p-3">
               <p className="text-[9px] font-bold tracking-[0.14em] text-gold uppercase">
-                Formação
+                Cuidados
               </p>
-              <p className="mt-1 text-xs text-cream">{about.formation}</p>
+              <p className="mt-1 text-xs text-cream">{about.specialties}</p>
             </div>
             <div className="border-l-2 border-gold-500 bg-white/5 p-3">
               <p className="text-[9px] font-bold tracking-[0.14em] text-gold uppercase">
-                Experiência
+                Atendimento
               </p>
-              <p className="mt-1 text-xs text-cream">{about.experience}</p>
+              <p className="mt-1 text-xs text-cream">{about.serviceNote}</p>
             </div>
           </div>
         </div>

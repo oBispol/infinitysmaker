@@ -49,8 +49,8 @@ export interface SiteContent {
     body: string;
     image: string;
     imageAlt: string;
-    formation: string;
-    experience: string;
+    specialties: string;
+    serviceNote: string;
   };
   services: ServiceItem[];
   gallery: {
@@ -80,8 +80,8 @@ export interface SiteContent {
 }
 
 export const site: SiteContent = {
-  shortName: "au.",
-  businessName: "Ateliê de Unhas",
+  shortName: "KM",
+  businessName: "KM - Popular",
   tagline: "Cuidado em cada detalhe",
   logo: {
     image: "/images/logo.webp",
@@ -92,7 +92,7 @@ export const site: SiteContent = {
     headline: "Um detalhe",
     headlineAccent: "que muda tudo.",
     description:
-      "Um espaço para desacelerar, cuidar de você e sair com as mãos do jeitinho que gosta.",
+      "Um espaço para desacelerar, cuidar de você e sair do seu jeitinho.",
     image: "/images/photo-1.webp",
     imageAlt: "Unhas cuidadas durante um atendimento no ateliê",
     note: "Beleza nos pequenos rituais",
@@ -100,15 +100,15 @@ export const site: SiteContent = {
 
   about: {
     eyebrow: "Quem vai cuidar de você",
-    title: "Prazer,",
-    titleAccent: "sou [nome].",
-    lead: "Manicure profissional, com carinho por cada detalhe.",
+    title: "Bem-vinda à",
+    titleAccent: "KM - Popular.",
+    lead: "Duas amigas, um mesmo cuidado: deixar você se sentindo bem.",
     body:
-      "Conte aqui, em poucas linhas, como você começou na área, quais cursos fez e o que gosta de fazer em cada atendimento. Este é o espaço para a cliente conhecer quem vai cuidar dela.",
+      "A KM - Popular nasceu da parceria de duas amigas que dividem o gosto por cuidar de gente. Aqui, cada atendimento é feito sem pressa, com atenção aos detalhes e aquele carinho de quem gosta do que faz — das unhas às sobrancelhas e cílios. É um espaço simples e acolhedor, para você chegar, relaxar e sair do seu jeitinho.",
     image: "/images/photo-2.webp",
-    imageAlt: "Foto do ateliê de unhas",
-    formation: "[Cursos ou certificações]",
-    experience: "[Tempo de atuação]",
+    imageAlt: "Um registro do dia a dia na KM - Popular",
+    specialties: "Unhas · Sobrancelhas · Cílios",
+    serviceNote: "Por ordem de chegada",
   },
 
   services: [
@@ -187,14 +187,10 @@ export const site: SiteContent = {
   },
 
   visit: {
-    address: "Rua e número · Bairro\nCidade — UF",
-    reference: "Adicione um ponto de referência para facilitar a chegada.",
-    hours: [
-      { label: "Segunda a sexta", value: "Inserir horário" },
-      { label: "Sábado", value: "Inserir horário" },
-      { label: "Domingo", value: "Fechado ou inserir horário" },
-    ],
-    mapQuery: "",
+    address: "Estrada do Iguatemi, 2881\nCidade Tiradentes — São Paulo, SP",
+    reference: "Box 3",
+    hours: [],
+    mapQuery: "Estrada do Iguatemi, 2881, Cidade Tiradentes, São Paulo - SP",
   },
 
   arrivalNote:
