@@ -155,7 +155,7 @@ export const site: SiteContent = {
     title: "Detalhes que",
     titleAccent: "a gente cria.",
     description:
-      "Uma seleção de trabalhos feitos por aqui. Clique em uma foto para ampliar.",
+      "Uma seleção de trabalhos feitos por aqui. Toque em uma foto para ampliar.",
     items: [
       {
         image: "/images/photo-1.webp",

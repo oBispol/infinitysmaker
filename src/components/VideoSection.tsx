@@ -44,7 +44,7 @@ export function VideoSection({ video }: { video: SiteContent["video"] }) {
             {video.description}
           </p>
           <p className="mt-6 text-[10px] font-semibold tracking-[0.16em] text-gold-200 uppercase">
-            Vídeo sem som automático
+            Toque no ícone para ouvir
           </p>
         </div>
 
