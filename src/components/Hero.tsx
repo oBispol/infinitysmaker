@@ -14,13 +14,13 @@ export function Hero({
   return (
     <section
       id="inicio"
-      className="relative overflow-hidden bg-[radial-gradient(ellipse_at_80%_40%,#311522_0%,#170f16_35%,#09090b_72%)] px-6 py-14 sm:py-20"
+      className="relative overflow-hidden bg-[radial-gradient(ellipse_at_80%_40%,#2e2611_0%,#171307_35%,#09090b_72%)] px-6 py-14 sm:py-20"
     >
       <div className="mx-auto mb-10 max-w-7xl">
         <img
           src={logo.image}
           alt={logo.alt}
-          className="mx-auto h-auto w-full max-w-[460px] rounded-2xl object-contain shadow-2xl ring-1 ring-white/10 sm:max-w-[540px]"
+          className="mx-auto h-auto w-full max-w-[460px] rounded-2xl object-contain shadow-2xl ring-1 ring-gold/30 sm:max-w-[540px]"
         />
       </div>
 
@@ -34,14 +34,14 @@ export function Hero({
           <h1 className="font-display text-[clamp(2.8rem,6vw,4.7rem)] leading-[1.05] tracking-tight text-cream">
             {hero.headline}
             <br />
-            <em className="font-normal text-rose-vivid">{hero.headlineAccent}</em>
+            <em className="text-gold-metallic font-normal">{hero.headlineAccent}</em>
           </h1>
 
           <p className="mt-6 max-w-md text-sm leading-relaxed text-muted sm:text-base">
             {hero.description}
           </p>
 
-          <div className="mt-8 flex max-w-lg items-start gap-3 border-l-2 border-rose-vivid bg-ink-900/80 p-4">
+          <div className="mt-8 flex max-w-lg items-start gap-3 border-l-2 border-gold-500 bg-ink-900/80 p-4">
             <span aria-hidden="true" className="font-display text-xl text-gold">
               ✳
             </span>
@@ -55,14 +55,14 @@ export function Hero({
           <div className="mt-9 flex flex-wrap items-center gap-5">
             <a
               href="#servicos"
-              className="inline-flex items-center gap-2 text-[11px] font-bold tracking-[0.14em] text-cream uppercase transition-colors hover:text-rose-vivid"
+              className="inline-flex items-center gap-2 text-[11px] font-bold tracking-[0.14em] text-cream uppercase transition-colors hover:text-gold-300"
             >
               Descubra os serviços
               <ArrowDown aria-hidden="true" className="h-4 w-4 text-gold" />
             </a>
             <WhatsAppLink
               number={whatsappNumber}
-              className="inline-flex items-center gap-2 text-[11px] font-bold tracking-[0.14em] text-rose-soft uppercase transition-colors hover:text-rose-vivid"
+              className="inline-flex items-center gap-2 text-[11px] font-bold tracking-[0.14em] text-gold-200 uppercase transition-colors hover:text-gold-300"
             >
               Falar pelo WhatsApp
             </WhatsAppLink>

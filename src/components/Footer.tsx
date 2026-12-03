@@ -24,7 +24,7 @@ export function Footer({
               href={instagramUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-sm text-rose-soft underline underline-offset-4 hover:text-rose-vivid"
+              className="text-sm text-gold-200 underline underline-offset-4 hover:text-gold-300"
             >
               Instagram
             </a>

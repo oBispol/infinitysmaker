@@ -11,7 +11,7 @@ export function Services({ services }: { services: ServiceItem[] }) {
               Um momento para você
             </p>
             <h2 className="font-display text-4xl leading-tight text-cream sm:text-5xl">
-              Cuidados que <em className="text-rose-vivid">fazem bem.</em>
+              Cuidados que <em className="text-gold-metallic">fazem bem.</em>
             </h2>
           </div>
           <p className="font-display text-base leading-relaxed text-muted italic">

@@ -7,10 +7,16 @@
   --color-ink-700: #2a2330;
   --color-cream: #f7f1f5;
   --color-muted: #b8aab4;
-  --color-rose-vivid: #f62986;
-  --color-rose-deep: #db2777;
-  --color-rose-soft: #f9a8d4;
-  --color-gold: #d5b45e;
+  --color-gold: #d4af37;
+  --color-gold-100: #faf0c8;
+  --color-gold-200: #f2dd9a;
+  --color-gold-300: #e8c76a;
+  --color-gold-400: #dcb24a;
+  --color-gold-500: #d4af37;
+  --color-gold-600: #b8912a;
+  --color-gold-700: #94711f;
+  --color-gold-800: #6f5518;
+  --color-gold-900: #4b3910;
   --font-sans: "DM Sans", Arial, sans-serif;
   --font-display: "Playfair Display", Georgia, serif;
 }
@@ -29,13 +35,39 @@ body {
 }
 
 ::selection {
-  background: var(--color-rose-vivid);
-  color: #fff;
+  background: var(--color-gold-500);
+  color: #09090b;
 }
 
 :focus-visible {
-  outline: 2px solid var(--color-gold);
+  outline: 2px solid var(--color-gold-300);
   outline-offset: 3px;
+}
+
+/* Texto com acabamento de dourado metálico. */
+.text-gold-metallic {
+  background-image: linear-gradient(
+    135deg,
+    #faf0c8 0%,
+    #e8c76a 35%,
+    #d4af37 55%,
+    #a97c1a 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Superfície metálica para botões e detalhes. */
+.bg-gold-metallic {
+  background-image: linear-gradient(
+    135deg,
+    #f7e7b0 0%,
+    #e8c76a 30%,
+    #d4af37 55%,
+    #a97c1a 100%
+  );
 }
 
 @media (prefers-reduced-motion: reduce) {

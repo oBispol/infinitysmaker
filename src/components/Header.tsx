@@ -5,13 +5,13 @@ export function Header() {
         aria-label="Navegação principal"
         className="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-x-8 gap-y-2 px-6 py-4 text-xs text-muted"
       >
-        <a className="transition-colors hover:text-rose-vivid" href="#servicos">
+        <a className="transition-colors hover:text-gold-300" href="#servicos">
           Serviços
         </a>
-        <a className="transition-colors hover:text-rose-vivid" href="#sobre">
+        <a className="transition-colors hover:text-gold-300" href="#sobre">
           O ateliê
         </a>
-        <a className="transition-colors hover:text-rose-vivid" href="#como-chegar">
+        <a className="transition-colors hover:text-gold-300" href="#como-chegar">
           Como chegar
         </a>
       </nav>

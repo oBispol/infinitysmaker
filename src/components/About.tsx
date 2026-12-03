@@ -4,7 +4,7 @@ export function About({ about }: { about: SiteContent["about"] }) {
   return (
     <section
       id="sobre"
-      className="bg-[linear-gradient(115deg,#121015,#1a1118)] px-6 py-20 sm:py-24"
+      className="bg-[linear-gradient(115deg,#121015,#1a1509)] px-6 py-20 sm:py-24"
     >
       <div className="mx-auto grid max-w-7xl items-center gap-12 lg:grid-cols-[0.9fr_1.1fr]">
         <div className="relative max-w-lg">
@@ -30,7 +30,7 @@ export function About({ about }: { about: SiteContent["about"] }) {
           <h2 className="font-display text-4xl leading-tight text-cream sm:text-5xl">
             {about.title}
             <br />
-            <em className="text-rose-vivid">{about.titleAccent}</em>
+            <em className="text-gold-metallic">{about.titleAccent}</em>
           </h2>
           <p className="mt-5 font-display text-lg leading-relaxed text-cream">
             {about.lead}
@@ -38,13 +38,13 @@ export function About({ about }: { about: SiteContent["about"] }) {
           <p className="mt-4 max-w-xl text-sm leading-relaxed text-muted">{about.body}</p>
 
           <div className="mt-7 grid max-w-xl gap-3 sm:grid-cols-2">
-            <div className="border-l-2 border-rose-vivid bg-white/5 p-3">
+            <div className="border-l-2 border-gold-500 bg-white/5 p-3">
               <p className="text-[9px] font-bold tracking-[0.14em] text-gold uppercase">
                 Formação
               </p>
               <p className="mt-1 text-xs text-cream">{about.formation}</p>
             </div>
-            <div className="border-l-2 border-rose-vivid bg-white/5 p-3">
+            <div className="border-l-2 border-gold-500 bg-white/5 p-3">
               <p className="text-[9px] font-bold tracking-[0.14em] text-gold uppercase">
                 Experiência
               </p>

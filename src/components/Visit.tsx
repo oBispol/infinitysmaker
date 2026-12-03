@@ -26,10 +26,10 @@ function MapEmbed({ query }: { query: string }) {
           <button
             type="button"
             onClick={() => (hasQuery ? setShow(true) : setHint(true))}
-            className="absolute inset-0 grid place-items-center bg-[repeating-linear-gradient(33deg,transparent_0_48px,#d5b45e22_49px_50px,transparent_51px_96px)] p-6 text-center"
+            className="absolute inset-0 grid place-items-center bg-[repeating-linear-gradient(33deg,transparent_0_48px,#d4af3722_49px_50px,transparent_51px_96px)] p-6 text-center"
           >
             <span>
-              <span aria-hidden="true" className="block font-display text-4xl text-rose-vivid">
+              <span aria-hidden="true" className="block font-display text-4xl text-gold">
                 ⌖
               </span>
               <span className="mt-2 block text-[10px] font-bold tracking-[0.18em] text-gold uppercase">
@@ -41,7 +41,7 @@ function MapEmbed({ query }: { query: string }) {
       </div>
 
       {hint ? (
-        <p role="status" className="mt-2 text-xs text-rose-soft">
+        <p role="status" className="mt-2 text-xs text-gold-200">
           Preencha `visit.mapQuery` em src/content/site.ts.
         </p>
       ) : null}
@@ -50,7 +50,7 @@ function MapEmbed({ query }: { query: string }) {
         href={mapsUrl}
         target="_blank"
         rel="noopener noreferrer"
-        className="mt-4 inline-flex items-center gap-2 text-xs font-semibold text-gold underline underline-offset-4 hover:text-rose-vivid"
+        className="mt-4 inline-flex items-center gap-2 text-xs font-semibold text-gold underline underline-offset-4 hover:text-gold-300"
       >
         <Navigation aria-hidden="true" className="h-4 w-4" />
         Abrir no Google Maps
@@ -68,7 +68,7 @@ export function Visit({ visit }: { visit: SiteContent["visit"] }) {
             Estamos por aqui
           </p>
           <h2 className="font-display text-4xl leading-tight text-cream sm:text-5xl">
-            Vai ser bom <em className="text-rose-vivid">receber você.</em>
+            Vai ser bom <em className="text-gold-metallic">receber você.</em>
           </h2>
           <p className="mt-5 max-w-sm text-sm leading-relaxed text-muted">
             Venha durante o horário de funcionamento. O atendimento é por ordem de chegada.
@@ -78,7 +78,7 @@ export function Visit({ visit }: { visit: SiteContent["visit"] }) {
         <div className="grid gap-6">
           <div className="grid gap-6 sm:grid-cols-2">
             <div className="flex gap-3">
-              <MapPin aria-hidden="true" className="h-5 w-5 shrink-0 text-rose-vivid" />
+              <MapPin aria-hidden="true" className="h-5 w-5 shrink-0 text-gold" />
               <p className="whitespace-pre-line text-sm leading-relaxed text-cream">
                 <span className="mb-1 block text-[9px] font-bold tracking-[0.16em] text-gold uppercase">
                   Endereço
@@ -87,7 +87,7 @@ export function Visit({ visit }: { visit: SiteContent["visit"] }) {
               </p>
             </div>
             <div className="flex gap-3">
-              <Clock aria-hidden="true" className="h-5 w-5 shrink-0 text-rose-vivid" />
+              <Clock aria-hidden="true" className="h-5 w-5 shrink-0 text-gold" />
               <div>
                 <p className="mb-1 text-[9px] font-bold tracking-[0.16em] text-gold uppercase">
                   Horários
@@ -101,7 +101,7 @@ export function Visit({ visit }: { visit: SiteContent["visit"] }) {
               </div>
             </div>
             <div className="flex gap-3 sm:col-span-2">
-              <Sparkles aria-hidden="true" className="h-5 w-5 shrink-0 text-rose-vivid" />
+              <Sparkles aria-hidden="true" className="h-5 w-5 shrink-0 text-gold" />
               <p className="text-sm leading-relaxed text-cream">
                 <span className="mb-1 block text-[9px] font-bold tracking-[0.16em] text-gold uppercase">
                   Ponto de referência
