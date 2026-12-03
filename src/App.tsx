@@ -19,7 +19,7 @@ export function App() {
         Pular para o conteúdo
       </a>
 
-      <Header shortName={site.shortName} businessName={site.businessName} />
+      <Header />
 
       <main id="conteudo">
         <Hero
