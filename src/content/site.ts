@@ -118,8 +118,8 @@ export const site: SiteContent = {
       title: "Manicure",
       description:
         "Cuidado das unhas, formato e esmaltação para renovar o visual das mãos.",
-      image: "/images/service-1.svg",
-      imageAlt: "Ilustração representando o serviço de manicure",
+      image: "/images/service-manicure.webp",
+      imageAlt: "Unhas feitas no ateliê durante o serviço de manicure",
     },
     {
       id: "pedicure",
@@ -127,26 +127,26 @@ export const site: SiteContent = {
       title: "Pedicure",
       description:
         "Um momento de cuidado e beleza também para os pés.",
-      image: "/images/service-2.svg",
-      imageAlt: "Ilustração representando o serviço de pedicure",
+      image: "/images/service-pedicure.webp",
+      imageAlt: "Pés cuidados durante o serviço de pedicure",
     },
     {
-      id: "esmaltação-gel",
-      label: "Um brilho especial",
-      title: "Esmaltação em gel",
+      id: "sobrancelhas",
+      label: "Um olhar bem desenhado",
+      title: "Design de sobrancelhas",
       description:
-        "Acabamento delicado para quem gosta de unhas sempre impecáveis.",
-      image: "/images/service-3.svg",
-      imageAlt: "Ilustração representando a esmaltação em gel",
+        "Design personalizado para valorizar o formato natural das suas sobrancelhas.",
+      image: "/images/service-sobrancelhas.webp",
+      imageAlt: "Sobrancelhas desenhadas no ateliê",
     },
     {
-      id: "nail-art",
-      label: "Detalhes que encantam",
-      title: "Nail art",
+      id: "cilios",
+      label: "Um olhar marcante",
+      title: "Cílios híbridos",
       description:
-        "Desenhos e detalhes para deixar as unhas com a sua personalidade.",
-      image: "/images/service-4.svg",
-      imageAlt: "Ilustração representando nail art",
+        "Fios aplicados com leveza para um olhar mais cheio e natural.",
+      image: "/images/service-cilios.webp",
+      imageAlt: "Cílios híbridos aplicados no ateliê",
     },
   ],
 

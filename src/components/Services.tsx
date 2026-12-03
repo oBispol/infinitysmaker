@@ -26,10 +26,6 @@ export function Services({ services }: { services: ServiceItem[] }) {
             <ServiceCard key={service.id} service={service} />
           ))}
         </div>
-
-        <p className="mt-5 text-[11px] text-muted">
-          ✳ Imagens ilustrativas dos serviços.
-        </p>
       </div>
     </section>
   );
