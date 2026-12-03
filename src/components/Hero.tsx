@@ -20,7 +20,7 @@ export function Hero({
         <img
           src={logo.image}
           alt={logo.alt}
-          className="mx-auto h-auto w-full max-w-[520px] select-none object-contain mix-blend-screen sm:max-w-[620px]"
+          className="mx-auto h-auto w-full max-w-[520px] select-none rounded-[1.75rem] object-contain mix-blend-screen sm:max-w-[620px] sm:rounded-[2.75rem]"
         />
       </div>
 
