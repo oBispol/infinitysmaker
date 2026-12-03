@@ -20,7 +20,7 @@ export function Hero({
         <img
           src={logo.image}
           alt={logo.alt}
-          className="mx-auto h-auto w-full max-w-[520px] object-contain sm:max-w-[620px]"
+          className="mx-auto h-auto w-full max-w-[520px] select-none object-contain mix-blend-screen sm:max-w-[620px]"
         />
       </div>
 
@@ -80,9 +80,6 @@ export function Hero({
             className="h-[380px] w-full rounded-t-[45%] object-cover object-center sm:h-[520px]"
           />
           <div className="absolute right-0 bottom-0 flex items-center gap-4 border border-gold/50 bg-ink-900/95 px-5 py-3 shadow-2xl">
-            <span aria-hidden="true" className="font-display text-3xl text-gold">
-              au.
-            </span>
             <span className="text-[9px] leading-relaxed tracking-[0.14em] text-muted uppercase">
               {hero.note}
             </span>
